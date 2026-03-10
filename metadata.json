@@ -1,0 +1,5 @@
+{
+  "name": "Plant Health Diagnostician",
+  "description": "Analyze potted plant images to determine health conditions and get actionable care recommendations.",
+  "requestFramePermissions": ["camera"]
+}
